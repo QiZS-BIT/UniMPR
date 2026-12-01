@@ -1,8 +1,8 @@
 # UniMPR: A Unified Framework for Multimodal Place Recognition with Heterogeneous Sensor Configurations
 
-[Zhangshuo Qi](https://github.com/QiZS-BIT)1, [Jingyi Xu](https://github.com/BIT-XJY)2, [Luqi Cheng](https://github.com/ChengLuqi)1, Shichen Wen1, Yiming Ma3, [Guangming Xiong](https://ieeexplore.ieee.org/author/37286205000)1*
+[Zhangshuo Qi](https://github.com/QiZS-BIT)<sup>1</sup>, [Jingyi Xu](https://github.com/BIT-XJY)<sup>2</sup>, [Luqi Cheng](https://github.com/ChengLuqi)<sup>1</sup>, Shichen Wen<sup>1</sup>, Yiming Ma<sup>3</sup>, [Guangming Xiong](https://ieeexplore.ieee.org/author/37286205000)<sup>1*</sup>
 
-1 Beijing Institute of Technology 2 Shanghai Jiao Tong University 3 University of New South Wales
+<sup>1</sup>Beijing Institute of Technology <sup>2</sup>Shanghai Jiao Tong University <sup>3</sup>University of New South Wales
 
 [[arxiv]](https://arxiv.org/pdf/2512.18279) [[IEEE TASE]](https://doi.org/10.1109/TASE.2026.3744418)
 
